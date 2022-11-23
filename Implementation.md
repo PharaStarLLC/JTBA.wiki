@@ -1,6 +1,8 @@
 ### Use JTBA in your project
 
-#### Add digitaldojo.tech Repository:
+You can download the JTBA as [JarFile here](https://ci.digitaldojo.tech/job/JTBA/)
+
+### Add Repository:
 
 ```groovy
 // Repository - Groovy
