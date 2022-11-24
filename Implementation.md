@@ -2,7 +2,7 @@
 
 You can download the JTBA as [JarFile here](https://ci.digitaldojo.tech/job/JTBA/)
 
-### Add Repository:
+### Add Repository
 
 ```groovy
 // Repository - Groovy
@@ -38,7 +38,7 @@ repositories {
 
 ---
 
-### Add Dependency:
+### Add Dependency
 
 ```groovy
 // Dependency - Groovy
