@@ -1,3 +1,9 @@
+# OUR CHATS
+- [Telegram](https://t.me/digitaldojo_tech)
+- [Discord](https://discord.gg/WyAqy5J3Yt)
+
+---
+
 [Telegram Bot API Docs](https://core.telegram.org/bots/api)
 - [Authorizing Bot](https://core.telegram.org/bots/api#authorizing-your-bot)
 - [Making requests](https://core.telegram.org/bots/api#making-requests)
