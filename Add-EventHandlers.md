@@ -71,3 +71,45 @@ class Showcase {
 ```
 
 ---
+
+#### Handlers with "external" Consumer
+
+```java
+import tech.digitaldojo.jtba.TelegramBot;
+import tech.digitaldojo.jtba.data.types.Message;
+import tech.digitaldojo.jtba.events.MessageEvents;
+import tech.digitaldojo.jtba.events.TelegramEvents;
+
+import java.util.function.Consumer;
+
+class Showcase {
+
+    private TelegramBot bot;
+
+    private void anything() {
+        bot.on(TelegramEvents.message, Showcase::onMessage);
+        bot.on(MessageEvents.text, new MyMessageConsumer(bot));
+    }
+
+    public void onMessage(Message message) {
+        // whatever
+    }
+
+    class MyMessageConsumer extends Consumer<Message> {
+
+        private final TelegramBot bot;
+
+        public MyMessageConsumer(TelegramBot bot) {
+            this.bot = bot;
+        }
+
+        @Override
+        public void accept(final Message message) {
+            System.out.println("Message: " + message);
+        }
+
+    }
+
+}
+```
+
